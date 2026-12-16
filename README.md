@@ -8,18 +8,18 @@ Desarrollo aplicaciones web y móviles orientadas a resolver problemas reales, c
 
 <p align="center">
   <a href="https://chiguin.com">
-    <img src="https://img.shields.io/badge/Portafolio-chiguin.com-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+    <img src="https://img.shields.io/badge/Portafolio-chiguin.com-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio profesional" />
   </a>
   <a href="https://www.linkedin.com/in/chiguin-chiang/">
-    <img src="https://img.shields.io/badge/LinkedIn-Chiguin%20Chiang-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Chiguin%20Chiang-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:contacto@chiguin.com">
-    <img src="https://img.shields.io/badge/Contacto-Email-555555?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Contacto-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo profesional" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,java,spring,kotlin,git,github,docker,mysql,mongodb,linux,cloudflare&perline=7" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,java,spring,kotlin,git,github,docker,mysql,mongodb,linux,cloudflare&perline=7" alt="Tecnologías de desarrollo" />
 </p>
 
 ---
@@ -28,9 +28,9 @@ Desarrollo aplicaciones web y móviles orientadas a resolver problemas reales, c
 
 Soy **desarrolladora de software y estudiante de Ingeniería Informática en Duoc UC**, con formación previa como Técnico en Administración.
 
-Mi experiencia en el área administrativa y hospitalaria me ha permitido identificar necesidades reales, comprender procesos y desarrollar soluciones tecnológicas orientadas a simplificar tareas, optimizar recursos y mejorar la gestión de información.
+Mi experiencia en el área administrativa y hospitalaria me ha permitido identificar necesidades reales, comprender procesos y desarrollar soluciones tecnológicas orientadas a simplificar tareas, automatizar operaciones y mejorar la gestión de información.
 
-Me interesa participar en las diferentes etapas del desarrollo de software, desde el análisis de requerimientos y diseño de la arquitectura hasta la implementación, las pruebas, el despliegue y el mantenimiento de aplicaciones.
+Me interesa participar en las diferentes etapas del ciclo de desarrollo de software, desde el análisis de requerimientos y diseño de la arquitectura hasta la implementación, las pruebas, el despliegue y el mantenimiento de aplicaciones.
 
 Actualmente desarrollo proyectos personales y académicos, integrando conocimientos de desarrollo Full Stack, aplicaciones móviles, bases de datos, servicios Cloud, inteligencia artificial y ciberseguridad.
 
@@ -41,7 +41,7 @@ Actualmente desarrollo proyectos personales y académicos, integrando conocimien
 - 🌐 Desarrollo Web y Full Stack.
 - ☕ Desarrollo Backend y microservicios.
 - 📱 Desarrollo de aplicaciones móviles.
-- 🏗️ Arquitectura de software.
+- 🏗️ Arquitectura e ingeniería de software.
 - ⚙️ Automatización de procesos.
 - ☁️ Cloud Computing y DevOps.
 - 🔐 Ciberseguridad y privacidad.
@@ -55,121 +55,75 @@ Actualmente desarrollo proyectos personales y académicos, integrando conocimien
 ## 💻 Lenguajes de programación y tecnologías web
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,java,kotlin&perline=8" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,java,kotlin" alt="Lenguajes y tecnologías web" />
 </p>
 
 HTML5 • CSS3 • JavaScript • Java • Kotlin • SQL • PL/SQL
 
-## 🎨 Desarrollo Frontend
+## 🎨 Frontend
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,vite,html,css,js" />
+  <img src="https://skillicons.dev/icons?i=react,vite,html,css,js" alt="Frontend" />
 </p>
 
-React • Vite • Diseño Responsive • HTML5 • CSS3 • JavaScript • Componentes reutilizables
+React • Vite • Diseño Responsive • Componentes reutilizables • ExcelJS • Docx.js • Web Speech API
 
-## ☕ Desarrollo Backend
+## ☕ Backend y microservicios
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,firebase,postman" />
+  <img src="https://skillicons.dev/icons?i=java,spring,firebase,postman" alt="Backend" />
 </p>
 
-- Java y Spring Boot.
-- Spring Cloud.
-- Desarrollo e integración de APIs REST.
-- Arquitectura de microservicios.
-- Eureka Server y Service Discovery.
-- API Gateway.
-- Spring Security.
-- Autenticación mediante JWT.
-- Swagger / OpenAPI.
-- Firebase Authentication.
+Java • Spring Boot • Spring Cloud • Spring Security • REST API • JWT • Eureka Server • API Gateway • HATEOAS • Swagger / OpenAPI • Firebase Authentication • Cloudflare Workers
 
-## 📱 Desarrollo de aplicaciones móviles
+## 📱 Desarrollo móvil
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,gradle" />
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,gradle" alt="Desarrollo móvil" />
 </p>
 
-- Kotlin.
-- Android Studio.
-- Jetpack Compose.
-- Kotlin Multiplatform.
-- Compose Multiplatform.
-- Arquitectura MVVM.
-- Room y SQLite.
-- Persistencia local.
-- Desarrollo Offline-First.
+Kotlin • Android Studio • Jetpack Compose • Kotlin Multiplatform • Compose Multiplatform • MVVM • Room • SQLite • Offline-First
 
 ## 🗄️ Bases de datos
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,firebase" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,firebase" alt="Bases de datos" />
 </p>
 
-**Bases de datos relacionales:**
+**Relacionales:** MySQL • Oracle Database • SQLite • Cloudflare D1
 
-- MySQL.
-- Oracle Database.
-- SQLite.
-- SQL y PL/SQL.
+**No relacionales:** MongoDB • MongoDB Atlas • Cloud Firestore
 
-**Bases de datos no relacionales:**
-
-- MongoDB.
-- MongoDB Atlas.
-- Cloud Firestore.
-
-**Conocimientos complementarios:**
-
-- Modelamiento de datos.
-- Persistencia de información.
-- Procedimientos almacenados.
-- Integración de bases de datos con aplicaciones.
-- Migraciones de bases de datos.
-- Validación e integridad de datos.
+**Conocimientos complementarios:** SQL • PL/SQL • Modelamiento de datos • Procedimientos almacenados • Flyway • Persistencia local • Integridad de datos
 
 ## ☁️ Cloud Computing y DevOps
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,cloudflare,aws,azure,firebase&perline=8" />
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,cloudflare,aws,azure,firebase&perline=8" alt="Cloud y DevOps" />
 </p>
 
-- Git y GitHub.
-- Gestión de ramas y Git Flow.
-- Pull Requests y control de versiones.
-- GitHub Actions.
-- Integración y despliegue continuo (CI/CD).
-- Docker y Docker Compose.
-- Cloudflare Pages.
-- Firebase Hosting.
-- Amazon Web Services (AWS).
-- Microsoft Azure.
+Git • GitHub • GitHub Actions • Docker • Docker Compose • Cloudflare Pages • Cloudflare Workers • Firebase Hosting • AWS • Microsoft Azure • CI/CD
+
+- Control de versiones y gestión de ramas.
+- Pull Requests y revisión de cambios.
+- Integración y despliegue continuo.
+- Contenerización de aplicaciones.
 - Configuración de dominios y subdominios.
 - Separación de entornos de desarrollo, pruebas y producción.
+- Automatización de despliegues.
 
 ## 🧪 Pruebas y calidad de software
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postman,githubactions,github" />
+  <img src="https://skillicons.dev/icons?i=postman,githubactions,maven,gradle" alt="Pruebas de software" />
 </p>
 
-- JUnit.
-- Mockito.
-- Postman.
-- Swagger / OpenAPI.
-- Pruebas unitarias.
-- Pruebas de integración.
-- Pruebas funcionales.
-- Pruebas automatizadas.
-- Pruebas de regresión.
-- Validación de compilaciones.
-- Verificación de funcionalidades antes del despliegue.
+JUnit • Mockito • Postman • Swagger / OpenAPI • Pruebas unitarias • Pruebas de integración • Pruebas funcionales • Pruebas automatizadas • Pruebas de regresión
 
 ## 🛠️ Herramientas de desarrollo
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,idea,androidstudio,git,github,postman,gradle,maven&perline=8" />
+  <img src="https://skillicons.dev/icons?i=vscode,idea,androidstudio,git,github,postman,gradle,maven&perline=8" alt="Herramientas de desarrollo" />
 </p>
 
 Visual Studio Code • IntelliJ IDEA • Android Studio • Git • GitHub • Postman • Gradle • Maven
@@ -178,11 +132,11 @@ Visual Studio Code • IntelliJ IDEA • Android Studio • Git • GitHub • P
 
 # 📂 Proyectos personales destacados
 
-Desarrollo soluciones tecnológicas a partir de necesidades reales, aplicando conocimientos de programación, arquitectura, experiencia de usuario, seguridad y automatización.
+Desarrollo soluciones tecnológicas a partir de necesidades reales, aplicando conocimientos de arquitectura, programación, experiencia de usuario, automatización y seguridad.
 
-Puedes conocer mis proyectos, demostraciones y tecnologías utilizadas en mi portafolio profesional.
+Todos mis proyectos personales son de autoría propia.
 
-🌐 **[www.chiguin.com](https://chiguin.com)**
+🌐 **[Conoce mi portafolio profesional](https://chiguin.com)**
 
 ---
 
@@ -190,21 +144,23 @@ Puedes conocer mis proyectos, demostraciones y tecnologías utilizadas en mi por
 
 **Proyecto personal · Repositorio privado · by Chiguin**
 
-Aplicación orientada al procesamiento y análisis de informes relacionados con tratamientos de Yodo-131.
-
-Su objetivo es automatizar la extracción de información desde documentos, facilitar el análisis de registros y generar estadísticas mediante una interfaz visual.
+Aplicación web orientada a automatizar el procesamiento de informes relacionados con tratamientos de Yodo-131, facilitando la extracción de información, el análisis de registros y la generación de estadísticas.
 
 ### ✨ Características
 
-- 📂 Lectura y procesamiento de documentos.
-- 📊 Generación de estadísticas y gráficos.
-- 🔎 Extracción estructurada de información.
-- 📋 Organización y visualización de registros.
-- 🔐 Procesamiento local de datos.
-- 🧪 Datos ficticios para demostraciones y pruebas.
-- 🌐 Interfaz web adaptable.
+- Lectura y procesamiento de documentos Word y Excel.
+- Extracción estructurada de información.
+- Generación de estadísticas y gráficos.
+- Visualización y organización de registros.
+- Procesamiento local de documentos.
+- Demostraciones mediante datos ficticios.
 
-**Enfoque:** automatización, análisis de información, privacidad y visualización de datos.
+<p>
+  <a href="https://yodo131.chiguin.com">
+    <img src="https://img.shields.io/badge/Abrir%20aplicación-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir Yodo-131" />
+  </a>
+  <img src="https://img.shields.io/badge/Repositorio-Privado-555555?style=for-the-badge&logo=github" alt="Repositorio privado" />
+</p>
 
 ---
 
@@ -212,22 +168,30 @@ Su objetivo es automatizar la extracción de información desde documentos, faci
 
 **Proyecto personal · by Chiguin**
 
-Aplicación web desarrollada a partir de una necesidad real identificada durante una clase universitaria, donde una docente comentó las dificultades que enfrentaba para registrar y organizar experiencias pedagógicas.
+Aplicación desarrollada a partir de una necesidad identificada durante una clase universitaria, donde una docente comentó las dificultades que enfrentaba para registrar experiencias pedagógicas.
 
-Una semana después de identificar el problema, desarrollé y entregué una primera versión funcional de ParvuLog.
+Una semana después de identificar el problema, entregué una primera versión funcional de la aplicación.
 
 ### ✨ Características
 
-- 🎙️ Registro mediante reconocimiento de voz.
-- 📝 Registro y edición manual de experiencias.
-- 📒 Bitácora diaria.
-- 👧 Gestión de participantes.
-- 📄 Generación de informes.
-- 🖨️ Impresión de documentos.
-- 📥 Exportación a Word (.docx).
-- 💾 Almacenamiento local.
+- Registro de experiencias mediante voz y texto.
+- Bitácora diaria y gestión de participantes.
+- Consulta de registros por fecha.
+- Generación de informes.
+- Exportación a Word e impresión.
+- Almacenamiento local.
+- Importación y exportación de respaldos.
 
-**Tecnologías:** HTML5, CSS3, JavaScript, Web Speech API y Docx.js.
+**Tecnologías:** HTML5 • CSS3 • JavaScript • Web Speech API • Docx.js
+
+<p>
+  <a href="https://parvulog.chiguin.com">
+    <img src="https://img.shields.io/badge/Abrir%20aplicación-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir ParvuLog" />
+  </a>
+  <a href="https://github.com/JstChiguin/ParvuLog">
+    <img src="https://img.shields.io/badge/Repositorio-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio ParvuLog" />
+  </a>
+</p>
 
 ---
 
@@ -235,21 +199,23 @@ Una semana después de identificar el problema, desarrollé y entregué una prim
 
 **Proyecto personal · Acceso restringido · by Chiguin**
 
-Aplicación web orientada a facilitar la consulta organizada de documentación histórica mediante una interfaz de solo lectura.
-
-El proyecto fue desarrollado considerando requerimientos específicos de acceso, confidencialidad y protección de la información.
+Aplicación web orientada a facilitar la consulta de documentación histórica mediante una interfaz de solo lectura, considerando requerimientos específicos de confidencialidad, privacidad y control de acceso.
 
 ### ✨ Características
 
-- 📑 Consulta organizada de documentos.
-- 🔎 Búsqueda y visualización de registros.
-- 👁️ Acceso en modalidad de solo lectura.
-- 🔐 Autenticación y acceso mediante cuenta autorizada.
-- 🛡️ Restricción de acceso a usuarios no autorizados.
-- 📂 Integración con Google Drive.
-- 📱 Interfaz adaptable.
+- Consulta y visualización organizada de documentos.
+- Búsqueda de registros.
+- Acceso en modalidad de solo lectura.
+- Autenticación mediante cuenta autorizada.
+- Integración con Google Drive.
+- Restricciones de acceso.
 
-**Enfoque:** gestión documental, privacidad, confidencialidad y control de acceso.
+<p>
+  <img src="https://img.shields.io/badge/Acceso-Restringido-555555?style=for-the-badge" alt="Acceso restringido" />
+  <a href="https://chiguin.com">
+    <img src="https://img.shields.io/badge/Ver%20portafolio-0891b2?style=for-the-badge" alt="Ver portafolio" />
+  </a>
+</p>
 
 ---
 
@@ -257,87 +223,132 @@ El proyecto fue desarrollado considerando requerimientos específicos de acceso,
 
 **Proyecto personal · Repositorio privado · by Chiguin**
 
-Aplicación web desarrollada para simplificar el registro, cálculo y control de horas extraordinarias, automatizando operaciones que normalmente se realizan de forma manual.
+Aplicación web que automatiza el registro, cálculo y control de horas extraordinarias, permitiendo aplicar reglas de cálculo y generar reportes de manera organizada.
 
 ### ✨ Características
 
-- 🕒 Registro y cálculo de horas extraordinarias.
-- 📅 Gestión de jornadas laborales.
-- 📋 Aplicación de reglas de cálculo.
-- 📊 Resumen de horas registradas.
-- 📄 Generación de reportes.
-- 📥 Exportación a PDF.
-- 🔔 Notificaciones.
-- 💾 Gestión local de información.
+- Registro y cálculo de horas extraordinarias.
+- Gestión de jornadas laborales.
+- Aplicación de reglas y límites de cálculo.
+- Resumen de horas.
+- Generación de reportes PDF.
+- Notificaciones y almacenamiento local.
 
-**Aplicación:** [hhee.chiguin.com](https://hhee.chiguin.com)
+<p>
+  <a href="https://hhee.chiguin.com">
+    <img src="https://img.shields.io/badge/Abrir%20aplicación-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir HHEE" />
+  </a>
+  <img src="https://img.shields.io/badge/Repositorio-Privado-555555?style=for-the-badge&logo=github" alt="Repositorio privado" />
+</p>
 
 ---
 
 ## 🎙️ MediVoz — Dictado médico inteligente
 
-**Proyecto personal · by Chiguin**
+**Proyecto personal · Inteligencia artificial aplicada · by Chiguin**
 
-Aplicación web orientada a facilitar la redacción de documentos mediante reconocimiento de voz y herramientas de procesamiento de texto.
-
-Integra tecnologías de reconocimiento de voz e inteligencia artificial local, priorizando la privacidad de la información.
+Aplicación web orientada a facilitar la redacción de documentos mediante reconocimiento de voz, incorporando inteligencia artificial local y herramientas de edición.
 
 ### ✨ Características
 
-- 🎤 Reconocimiento y transcripción de voz.
-- 🤖 Reconocimiento de voz mediante Whisper.
-- 💻 Procesamiento local mediante modelos ONNX.
-- 📝 Edición de texto.
-- 📄 Exportación a Word.
-- 🖨️ Impresión de documentos.
-- 🔐 Historial local con opción de cifrado.
-- 🛡️ Controles de seguridad y privacidad.
+- Reconocimiento y transcripción de voz.
+- Procesamiento local mediante Whisper y ONNX.
+- Reconocimiento de voz mediante el navegador como alternativa.
+- Edición de documentos.
+- Exportación a Word e impresión.
+- Historial local con cifrado opcional AES-GCM.
+- Controles de seguridad y privacidad.
 
-**Aplicación:** [medivoz.chiguin.com](https://medivoz.chiguin.com)
+**Tecnologías:** JavaScript • Whisper • ONNX • Web Speech API • Web Crypto API
+
+<p>
+  <a href="https://medivoz-chiguin.pages.dev">
+    <img src="https://img.shields.io/badge/Abrir%20aplicación-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir MediVoz" />
+  </a>
+</p>
 
 ---
 
-## ✒️ FirmaStudio — Creador de firmas digitales animadas
+## 📚 IrregularVerbs — Aprendizaje de inglés mediante audio
 
-**Proyecto personal · by Chiguin**
+**Proyecto personal · Web y Android · by Chiguin**
 
-Aplicación web para la creación, personalización y exportación de firmas digitales animadas destinadas a correos electrónicos.
-
-El proyecto nació a partir de la necesidad de generar firmas profesionales y personalizadas, simplificando su edición y optimizando su compatibilidad con clientes de correo electrónico.
+Aplicación desarrollada a partir de una necesidad personal: facilitar el aprendizaje de verbos irregulares en inglés mediante audio, sin depender constantemente de una pantalla.
 
 ### ✨ Características
 
-- 🎨 Personalización visual de firmas.
-- 🖼️ Incorporación de imágenes y logotipos.
-- ✨ Elementos animados.
-- 📥 Exportación a PNG, GIF y HTML.
-- 💾 Importación y exportación de configuraciones.
-- 📧 Optimización de archivos para Outlook.
-- 📦 Optimización del tamaño de archivos animados.
+- Reproducción mediante síntesis de voz.
+- Repetición configurable.
+- Organización de verbos por grupos.
+- Exclusión individual de verbos.
+- Reproducción continua y bucles.
+- Diseño adaptable.
+- Versión para Android.
 
-**Aplicación:** [firmastudio.chiguin.com](https://firmastudio.chiguin.com)
+**Tecnologías:** HTML5 • CSS3 • JavaScript • Web Speech API • Android
+
+<p>
+  <a href="https://irregularverbs.chiguin.com">
+    <img src="https://img.shields.io/badge/Abrir%20aplicación-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir IrregularVerbs" />
+  </a>
+  <a href="https://github.com/JstChiguin/IrregularVerbs">
+    <img src="https://img.shields.io/badge/Repositorio-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio IrregularVerbs" />
+  </a>
+</p>
 
 ---
 
-## 📚 Irregular Verbs — Aprendizaje de inglés mediante audio
+## 🎧 Practica — Plataforma de estudio interactivo
 
-**Proyecto personal · Desarrollo web y móvil · by Chiguin**
+**Proyecto personal · Tecnología educativa · by Chiguin**
 
-Aplicación desarrollada a partir de una necesidad personal: aprovechar el tiempo disponible durante mis trayectos diarios para estudiar verbos irregulares en inglés mediante audio.
-
-Su objetivo es facilitar el aprendizaje auditivo, permitiendo escuchar y repetir verbos sin depender constantemente de una pantalla.
+Aplicación web orientada a facilitar el estudio autónomo mediante herramientas de memorización, práctica, evaluación y seguimiento del aprendizaje.
 
 ### ✨ Características
 
-- 🔊 Reproducción mediante síntesis de voz.
-- 🔁 Repetición configurable.
-- 📂 Organización de verbos por grupos.
-- 🔇 Exclusión individual de verbos.
-- 🎧 Reproducción continua y bucles.
-- 📱 Diseño responsive.
-- 📲 Desarrollo de una versión para Android.
+- Creación y edición de preguntas.
+- Modo de estudio y memorización.
+- Simulación de exámenes.
+- Práctica oral con grabación de voz.
+- Seguimiento del progreso mediante gráficos.
+- Importación y exportación de preguntas.
+- Almacenamiento local.
 
-**Tecnologías:** HTML5, CSS3, JavaScript y Web Speech API, entre otras tecnologías utilizadas en su evolución móvil.
+<p>
+  <a href="https://practica.chiguin.com">
+    <img src="https://img.shields.io/badge/Abrir%20aplicación-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir Practica" />
+  </a>
+  <a href="https://github.com/JstChiguin/PractPruebOral">
+    <img src="https://img.shields.io/badge/Repositorio-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio Practica" />
+  </a>
+</p>
+
+---
+
+## ✒️ FirmaStudio — Editor de firmas de correo electrónico
+
+**Proyecto personal · by Chiguin**
+
+Aplicación web para la creación, personalización y exportación de firmas de correo electrónico estáticas y animadas.
+
+### ✨ Características
+
+- Edición y personalización visual.
+- Incorporación de imágenes y logotipos.
+- Elementos animados.
+- Exportación a PNG, GIF y HTML.
+- Importación y exportación de configuraciones.
+- Optimización de archivos animados para Outlook.
+- Acceso controlado a plantillas privadas.
+- Protección de configuraciones sensibles.
+
+**Tecnologías:** JavaScript • HTML5 • CSS3 • Cloudflare Pages • Cloudflare Workers • Cloudflare D1 • Web Crypto API
+
+<p>
+  <a href="https://firmastudio.chiguin.com">
+    <img src="https://img.shields.io/badge/Abrir%20aplicación-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir FirmaStudio" />
+  </a>
+</p>
 
 ---
 
@@ -345,37 +356,45 @@ Su objetivo es facilitar el aprendizaje auditivo, permitiendo escuchar y repetir
 
 **Proyecto personal · En desarrollo · Repositorio privado · by Chiguin**
 
-Proyecto de software orientado a optimizar procesos médico-administrativos mediante la centralización de información, automatización de tareas y gestión organizada de registros.
+Proyecto de software orientado a optimizar procesos médico-administrativos mediante la centralización de información, automatización de tareas, trazabilidad y gestión organizada de registros.
 
 Nace a partir de necesidades identificadas durante mi experiencia en el área administrativa hospitalaria.
 
 ### 🎯 Áreas funcionales contempladas
 
-- 👨‍⚕️ Gestión de profesionales médicos.
-- 📅 Programación horaria.
-- 📝 Permisos y ausentismo.
-- 📋 Gestión de registros administrativos.
-- 📊 Estadísticas y reportes.
-- 📥 Exportación de información.
-- 👥 Administración de usuarios, roles y permisos.
-- 🔐 Autenticación y control de acceso.
-- 🧾 Auditoría y trazabilidad de operaciones.
+- Gestión de censos hospitalarios e interconsultas.
+- Gestión de profesionales médicos.
+- Programación horaria y cobertura asistencial.
+- Permisos y ausentismo.
+- Registros administrativos y reportes.
+- Estadísticas y exportación de información.
+- Administración de usuarios, roles y permisos.
+- Auditoría y trazabilidad.
 
-### 🏗️ Arquitectura y desarrollo
+### 🏗️ Enfoque técnico
 
-El proyecto contempla una arquitectura modular, separación de responsabilidades, componentes reutilizables y entornos independientes de desarrollo y pruebas.
+- Arquitectura modular.
+- Separación de responsabilidades.
+- Componentes reutilizables.
+- Entornos independientes de desarrollo y pruebas.
+- Autenticación y control de acceso.
+- Seguridad y privacidad desde el diseño.
+- Evaluación de estándares de interoperabilidad en salud.
 
-Su diseño considera autenticación, control de acceso, protección de información sensible y utilización de datos ficticios durante el desarrollo.
-
-**Estado:** En desarrollo.
+**Estado:** En desarrollo activo.
 
 *Proyecto de autoría personal. No constituye un sistema institucional oficial ni implica adopción o aprobación por parte de una institución de salud.*
+
+<p>
+  <img src="https://img.shields.io/badge/Estado-En%20desarrollo-E5A50A?style=for-the-badge" alt="Proyecto en desarrollo" />
+  <img src="https://img.shields.io/badge/Repositorio-Privado-555555?style=for-the-badge&logo=github" alt="Repositorio privado" />
+</p>
 
 ---
 
 # 🎓 Proyectos académicos
 
-Proyectos desarrollados durante mi formación en Ingeniería Informática, aplicando conocimientos de arquitectura de software, desarrollo Full Stack, bases de datos y aplicaciones móviles.
+Proyectos desarrollados durante mi formación en Ingeniería Informática, aplicando conocimientos de desarrollo Full Stack, arquitectura, bases de datos y aplicaciones móviles.
 
 ---
 
@@ -383,25 +402,26 @@ Proyectos desarrollados durante mi formación en Ingeniería Informática, aplic
 
 **Proyecto académico · Desarrollo Full Stack**
 
-Plataforma desarrollada para gestionar diferentes procesos relacionados con una clínica nutricional, aplicando arquitectura de microservicios e integración entre aplicaciones frontend, backend y bases de datos.
+Plataforma orientada a la gestión de procesos de una clínica nutricional, integrando frontend, backend, arquitectura de microservicios y bases de datos.
+
+He trabajado en el proyecto académico grupal y en una versión individual para profundizar en la implementación, seguridad, integración y persistencia de datos.
 
 ### ✨ Características
 
-- 🧩 Arquitectura de microservicios.
-- 🌐 APIs REST.
-- 🎨 Frontend desarrollado con React.
-- ☕ Backend desarrollado con Spring Boot.
-- 🔐 Autenticación y autorización.
-- 👥 Control de acceso basado en roles.
-- 🗄️ Integración con bases de datos.
-- 🐳 Contenerización mediante Docker.
-- 📚 Documentación de endpoints.
-- 🧪 Pruebas unitarias y de integración.
-- ☁️ Experiencia de despliegue en servicios Cloud.
+- Frontend desarrollado con React.
+- Backend desarrollado con Spring Boot.
+- Arquitectura de microservicios.
+- Desarrollo e integración de APIs REST.
+- Autenticación y autorización mediante JWT.
+- Control de acceso basado en roles.
+- Bases de datos relacionales y no relacionales.
+- Contenerización mediante Docker.
+- Documentación y pruebas de servicios.
+- Experiencia de despliegue en servicios Cloud.
 
-Durante el desarrollo de este proyecto he trabajado con bases de datos relacionales y no relacionales, abordando diferentes alternativas de persistencia e integración de servicios.
+**Tecnologías utilizadas en sus distintas implementaciones:**
 
-**Tecnologías:** Java, Spring Boot, React, JavaScript, JWT, Oracle Database, MySQL, MongoDB, Docker y Swagger / OpenAPI.
+Java • Spring Boot • React • JavaScript • JWT • Oracle Database • MySQL • MongoDB • Docker • AWS • Swagger / OpenAPI
 
 ---
 
@@ -409,21 +429,26 @@ Durante el desarrollo de este proyecto he trabajado con bases de datos relaciona
 
 **Proyecto académico · Arquitectura de microservicios**
 
-Aplicación orientada a la gestión de diferentes procesos de una plataforma médica, desarrollada mediante una arquitectura basada en microservicios.
+Plataforma desarrollada para gestionar diferentes procesos médicos mediante una arquitectura basada en microservicios.
 
 ### ✨ Características
 
-- 🧩 Arquitectura de microservicios.
-- 🌐 Desarrollo de APIs REST.
-- 🔗 Comunicación entre servicios.
-- 🗺️ Service Discovery.
-- 🚪 API Gateway.
-- 📚 Documentación de endpoints.
-- 🗄️ Persistencia de información.
-- 🐳 Entorno contenerizado.
-- 🧪 Pruebas de servicios.
+- Desarrollo de APIs REST.
+- Comunicación entre microservicios.
+- Service Discovery y API Gateway.
+- Persistencia de información.
+- Migraciones de bases de datos.
+- Documentación de endpoints.
+- Entorno contenerizado.
+- Pruebas de servicios.
 
-**Tecnologías:** Java, Spring Boot, Spring Cloud, MySQL, Flyway, Docker, Eureka Server, API Gateway y Swagger / OpenAPI.
+**Tecnologías:** Java • Spring Boot • Spring Cloud • MySQL • Flyway • Docker • Eureka Server • API Gateway • HATEOAS • Swagger / OpenAPI
+
+<p>
+  <a href="https://github.com/JstChiguin/Medilink">
+    <img src="https://img.shields.io/badge/Repositorio-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio MediLink" />
+  </a>
+</p>
 
 ---
 
@@ -431,210 +456,186 @@ Aplicación orientada a la gestión de diferentes procesos de una plataforma mé
 
 **Proyecto académico · Desarrollo Android**
 
-Aplicación móvil desarrollada utilizando Kotlin y Jetpack Compose, aplicando conceptos de arquitectura de software, persistencia local y diseño de interfaces.
+Aplicación móvil desarrollada mediante Kotlin y Jetpack Compose, aplicando conceptos de arquitectura, interfaces declarativas y persistencia local.
 
 ### ✨ Características
 
-- 📱 Desarrollo nativo para Android.
-- 🎨 Interfaces declarativas.
-- 🏗️ Arquitectura MVVM.
-- 🗄️ Persistencia local.
-- 🔄 Gestión del estado de la aplicación.
-- 🧩 Separación de responsabilidades.
-- 📶 Enfoque Offline-First.
+- Desarrollo nativo para Android.
+- Arquitectura MVVM.
+- Interfaces declarativas.
+- Persistencia local mediante Room y SQLite.
+- Gestión del estado.
+- Separación de responsabilidades.
+- Enfoque Offline-First.
 
-**Tecnologías:** Kotlin, Android Studio, Jetpack Compose, Room, SQLite y Gradle.
+**Tecnologías:** Kotlin • Android Studio • Jetpack Compose • Room • SQLite • Gradle
 
 ---
 
 # 🏗️ Arquitectura e Ingeniería de Software
 
-Durante mi formación y el desarrollo de mis proyectos he aplicado conocimientos relacionados con:
+Durante mi formación y el desarrollo de proyectos he aplicado conocimientos relacionados con:
 
-- 📋 Análisis y levantamiento de requerimientos.
-- 📝 Requerimientos funcionales y no funcionales.
-- 📐 Diseño de soluciones tecnológicas.
-- 🧩 Arquitectura modular.
-- 🌐 Arquitectura cliente-servidor.
-- 🔗 Arquitectura de microservicios.
-- 📱 Arquitecturas MVC y MVVM.
-- 💻 Programación orientada a objetos.
-- ⚙️ Separación de responsabilidades.
-- ♻️ Componentes reutilizables.
-- 📊 Modelamiento de datos.
-- 📑 Diagramas UML.
-- 🔄 Metodologías ágiles.
-- 🌿 Scrum y Git Flow.
-- 🧪 Pruebas y aseguramiento de calidad.
-- 📚 Documentación técnica.
-- 🚀 Despliegue y mantenimiento de aplicaciones.
+- Análisis y levantamiento de requerimientos.
+- Requerimientos funcionales y no funcionales.
+- Modelamiento de procesos y diagramas UML.
+- Programación orientada a objetos.
+- Arquitectura modular y cliente-servidor.
+- Arquitectura de microservicios.
+- Patrones MVC y MVVM.
+- Separación de responsabilidades.
+- Componentes reutilizables.
+- Modelamiento y persistencia de datos.
+- Scrum y metodologías ágiles.
+- Documentación técnica.
+- Integración y despliegue continuo.
+- Pruebas y mantenimiento de software.
 
 ---
 
-# 🔐 Ciberseguridad, seguridad y privacidad
+# 🔐 Ciberseguridad y privacidad
 
 La seguridad y la privacidad de la información son aspectos fundamentales que considero durante el diseño, desarrollo y despliegue de mis aplicaciones.
 
-Mi objetivo es incorporar buenas prácticas desde las primeras etapas del desarrollo, reduciendo riesgos y protegiendo la información procesada por cada solución.
+Mi enfoque busca incorporar buenas prácticas desde las primeras etapas del desarrollo, especialmente cuando las soluciones procesan información sensible.
 
 ## 🛡️ Seguridad aplicada al desarrollo
 
 - Autenticación y autorización de usuarios.
 - Control de acceso basado en roles (RBAC).
-- Gestión de sesiones.
-- Autenticación mediante JWT.
-- Cifrado de información.
-- Procesamiento local de datos sensibles.
+- Gestión de sesiones y tokens JWT.
+- Cifrado de información mediante AES-GCM.
+- Web Crypto API.
+- Procesamiento local de información sensible.
 - Protección de credenciales y secretos.
 - Validación de entradas.
-- Configuración de políticas de seguridad.
-- Encabezados de seguridad HTTP.
-- Separación de entornos.
+- Prevención de vulnerabilidades.
+- Content Security Policy (CSP).
+- HTTP Strict Transport Security (HSTS).
 - Revisión de dependencias.
-- Uso de datos sintéticos para pruebas.
+- Separación de entornos.
+- Uso de datos sintéticos en pruebas y demostraciones.
 - Verificaciones de seguridad antes del despliegue.
 
-## 🧪 Laboratorios de ciberseguridad
+## 🧪 Linux y laboratorios de ciberseguridad
 
-Complemento mi formación mediante prácticas de ciberseguridad y administración de sistemas en laboratorios virtualizados y entornos controlados.
+Complemento mi formación mediante prácticas de administración de sistemas y ciberseguridad en entornos virtualizados, controlados y autorizados.
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kali,ubuntu,linux,bash" />
+  <img src="https://skillicons.dev/icons?i=kali,ubuntu,linux,bash" alt="Linux y ciberseguridad" />
 </p>
 
-### Entornos y herramientas
+### Herramientas y entornos
 
 - 🐉 Kali Linux.
 - 🐧 Ubuntu Linux.
+- 🦜 Parrot Security.
 - 💻 VirtualBox.
 - 🎯 Metasploitable.
-- 🖥️ Terminal Linux.
+- 🖥️ Terminal Linux y Bash.
 - 🔐 SSH.
 - 📁 SCP / SFTP.
 
-### Conocimientos prácticos en desarrollo
+### Áreas de aprendizaje práctico
 
 - Administración de usuarios, grupos y permisos.
 - Gestión del sistema de archivos.
-- Uso de comandos de terminal.
 - Administración básica de sistemas Linux.
 - Redes y comunicación entre máquinas virtuales.
-- Conexiones remotas mediante SSH.
-- Transferencia segura de archivos.
+- Conexiones remotas y transferencia segura de archivos.
 - Reconocimiento y análisis básico de sistemas.
 - Laboratorios con máquinas vulnerables.
-- Pivoting en entornos controlados y autorizados.
+- Pivoting dentro de entornos autorizados.
+- Identificación de vulnerabilidades.
 - Fundamentos de ciberseguridad defensiva.
-- Identificación de vulnerabilidades y medidas de protección.
 
 ---
 
 # 🤖 Inteligencia artificial aplicada
 
-Actualmente exploro la incorporación de inteligencia artificial en soluciones tecnológicas, especialmente en aplicaciones relacionadas con automatización, productividad, reconocimiento de voz y procesamiento de información.
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,js,py" />
-</p>
+Exploro la integración de inteligencia artificial en aplicaciones de software, especialmente en soluciones relacionadas con automatización, productividad, reconocimiento de voz y privacidad de la información.
 
 ### Tecnologías y áreas de exploración
 
-- 🤖 Modelos de inteligencia artificial ejecutados localmente.
-- 🦙 Ollama.
-- 🎙️ Whisper.
+- 🦙 Ollama y ejecución local de modelos de lenguaje.
+- 🎙️ Whisper para reconocimiento de voz.
 - 🧠 Modelos ONNX.
-- 🗣️ Reconocimiento de voz (Speech-to-Text).
-- 🔊 Síntesis de voz (Text-to-Speech).
+- 🗣️ Speech-to-Text.
+- 🔊 Text-to-Speech.
 - 📄 Procesamiento y análisis de documentos.
 - ⚙️ Automatización inteligente de procesos.
-- 🔐 Inteligencia artificial orientada a la privacidad.
 - 📚 Fundamentos de RAG (Retrieval-Augmented Generation).
+- 🔐 Inteligencia artificial orientada a la privacidad.
 
-Me interesa especialmente la utilización de inteligencia artificial local como alternativa para reducir la exposición de información sensible a servicios externos.
+Me interesa especialmente la ejecución local de modelos de inteligencia artificial como alternativa para reducir la exposición de información sensible a servicios externos.
 
 ---
 
 # 📜 Formación y certificaciones
 
-### 🎓 Formación académica
+## 🎓 Formación académica
 
 - **Ingeniería Informática — Duoc UC.**
+
   Actualmente cursando.
 
 - **Técnico en Administración.**
 
-### 📚 Formación complementaria
+## 📚 Formación complementaria
 
 He complementado mi formación mediante cursos, certificaciones y actividades relacionadas con:
 
-- 🤖 Inteligencia artificial.
-- 🔐 Ciberseguridad.
-- 🔄 Scrum y metodologías ágiles.
-- 💻 Desarrollo de software.
-- 📊 Herramientas de productividad.
-- 🧠 Tecnologías emergentes.
+- Inteligencia artificial.
+- Ciberseguridad.
+- Scrum y metodologías ágiles.
+- Desarrollo de software.
+- Herramientas de productividad.
+- Tecnologías emergentes.
 
 Mis certificaciones y credenciales públicas están disponibles en mi portafolio profesional.
 
-🌐 **[Ver formación y certificaciones](https://chiguin.com)**
+<p>
+  <a href="https://chiguin.com">
+    <img src="https://img.shields.io/badge/Ver%20formación%20y%20certificaciones-0891b2?style=for-the-badge" alt="Formación y certificaciones" />
+  </a>
+</p>
 
 ---
 
-# 📖 Actualmente aprendiendo
+# 📖 Aprendizaje continuo
 
-Mantengo un proceso de aprendizaje continuo, profundizando especialmente en:
+Actualmente continúo profundizando mis conocimientos en:
 
-- 🏗️ Arquitectura y diseño de software.
+- 🏗️ Arquitectura e ingeniería de software.
 - 🌐 Desarrollo Full Stack.
 - ☕ Java y Spring Boot.
-- 🧩 Arquitectura de microservicios.
 - 📱 Desarrollo móvil y multiplataforma.
+- ☁️ Cloud Computing, DevOps y DevSecOps.
 - 🗄️ Bases de datos relacionales y no relacionales.
-- ☁️ Cloud Computing y DevOps.
 - 🔐 Ciberseguridad aplicada al desarrollo.
 - 🐧 Administración de sistemas Linux.
 - 🤖 Inteligencia artificial local.
 - 🧪 Automatización de pruebas.
-- 🛡️ Desarrollo de software seguro.
-
----
-
-# 🎯 Objetivos profesionales
-
-- Continuar creciendo como desarrolladora de software.
-
-- Diseñar y desarrollar soluciones tecnológicas orientadas a problemas reales.
-
-- Contribuir a la innovación tecnológica, especialmente en las áreas de salud y educación.
-
-- Profundizar en arquitectura de software y desarrollo Full Stack.
-
-- Ampliar mis conocimientos en desarrollo móvil, ciberseguridad e inteligencia artificial.
-
-- Aplicar buenas prácticas de seguridad, privacidad y calidad durante todo el ciclo de desarrollo.
-
-- Construir aplicaciones mantenibles, funcionales y orientadas a las necesidades de sus usuarios.
-
-- Continuar fortaleciendo mi portafolio profesional mediante proyectos personales y académicos.
+- 🏥 Interoperabilidad de sistemas de salud.
 
 ---
 
 # 🌱 Mi filosofía de desarrollo
 
-> La tecnología adquiere verdadero valor cuando permite resolver una necesidad real.
+> **La tecnología adquiere verdadero valor cuando permite resolver una necesidad real.**
 
-Cada proyecto representa una oportunidad para comprender un problema, diseñar una solución, tomar decisiones técnicas, superar dificultades y transformar los conocimientos adquiridos en aplicaciones funcionales.
-
-Mis desarrollos priorizan:
+Mis proyectos priorizan:
 
 - 💡 Innovación aplicada a necesidades reales.
-- 👤 Experiencia y necesidades del usuario.
-- 🧩 Organización y mantenibilidad del código.
+- 👤 Experiencia del usuario.
+- 🧩 Arquitectura y mantenibilidad del código.
 - 🔐 Seguridad y privacidad.
 - ⚙️ Automatización de procesos.
-- 🧪 Calidad y pruebas.
+- 🧪 Calidad y pruebas automatizadas.
 - 📚 Aprendizaje continuo.
-- 💻 Uso responsable de recursos tecnológicos.
+- 🌐 Uso de tecnologías abiertas y accesibles.
+
+Mi objetivo es continuar desarrollando soluciones tecnológicas funcionales, seguras y mantenibles que generen un impacto positivo en las personas y sus actividades.
 
 ---
 
@@ -642,16 +643,16 @@ Mis desarrollos priorizan:
 
 <p align="center">
   <a href="https://chiguin.com">
-    <img src="https://img.shields.io/badge/Portafolio-chiguin.com-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+    <img src="https://img.shields.io/badge/Portafolio-chiguin.com-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio" />
   </a>
   <a href="https://www.linkedin.com/in/chiguin-chiang/">
-    <img src="https://img.shields.io/badge/LinkedIn-Chiguin%20Chiang-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Chiguin%20Chiang-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:contacto@chiguin.com">
-    <img src="https://img.shields.io/badge/Email-Contacto-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Contacto-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo electrónico" />
   </a>
   <a href="https://github.com/JstChiguin">
-    <img src="https://img.shields.io/badge/GitHub-JstChiguin-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-JstChiguin-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
