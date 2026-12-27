@@ -7,15 +7,7 @@
 Desarrollo aplicaciones web, móviles y herramientas de automatización orientadas a resolver problemas reales. Combino mi experiencia administrativa y hospitalaria con el desarrollo de software, la seguridad, la privacidad y la inteligencia artificial aplicada.
 
 <p align="center">
-  <a href="https://chiguin.com">
-    <img src="https://img.shields.io/badge/Portafolio-chiguin.com-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio profesional" />
-  </a>
-  <a href="https://www.linkedin.com/in/chiguin-chiang/">
-    <img src="https://img.shields.io/badge/LinkedIn-Chiguin%20Chiang-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:contacto@chiguin.com">
-    <img src="https://img.shields.io/badge/Contacto-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo profesional" />
-  </a>
+  <a href="https://chiguin.com"><strong>🌐 Portafolio profesional</strong></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/chiguin-chiang/"><strong>💼 LinkedIn</strong></a> &nbsp;·&nbsp; <a href="mailto:contacto@chiguin.com"><strong>✉️ Correo profesional</strong></a>
 </p>
 
 <p align="center">
@@ -160,12 +152,7 @@ Plataforma orientada a digitalizar la evaluación semanal y final de internos en
 
 **Estado:** Sistema en desarrollo, con acceso restringido. La demostración pública es una maqueta independiente con datos ficticios, sin acceso al sistema completo. El sistema no está aprobado para el uso de datos reales y no dispone de auditoría independiente.
 
-<p>
-  <a href="https://demo-docenclin.chiguin.com/">
-    <img src="https://img.shields.io/badge/Abrir%20demostraci%C3%B3n-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir demostración de DocenClin" />
-  </a>
-  <img src="https://img.shields.io/badge/Repositorio-Privado-555555?style=for-the-badge&logo=github" alt="Repositorio privado" />
-</p>
+**[🌐 Abrir demostración de DocenClin](https://demo-docenclin.chiguin.com/)** &nbsp;·&nbsp; *🔒 Repositorio privado*
 
 ---
 
@@ -185,12 +172,7 @@ Aplicación web orientada a automatizar el procesamiento de informes relacionado
 - Demostración web mediante datos sintéticos.
 - Prototipo nativo para Windows en desarrollo, con Go y Gio.
 
-<p>
-  <a href="https://yodo131.chiguin.com">
-    <img src="https://img.shields.io/badge/Abrir%20demostración-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir demostración de Yodo-131" />
-  </a>
-  <img src="https://img.shields.io/badge/Repositorio-Privado-555555?style=for-the-badge&logo=github" alt="Repositorio privado" />
-</p>
+**[🌐 Abrir demostración de Yodo-131](https://yodo131.chiguin.com)** &nbsp;·&nbsp; *🔒 Repositorio privado*
 
 ---
 
@@ -209,12 +191,7 @@ Aplicación web orientada a facilitar la consulta de documentación histórica m
 - Integración con Google Drive.
 - Restricciones de acceso.
 
-<p>
-  <img src="https://img.shields.io/badge/Acceso-Restringido-555555?style=for-the-badge" alt="Acceso restringido" />
-  <a href="https://chiguin.com">
-    <img src="https://img.shields.io/badge/Ver%20portafolio-0891b2?style=for-the-badge" alt="Ver portafolio" />
-  </a>
-</p>
+*🔒 Acceso restringido* &nbsp;·&nbsp; **[🌐 Ver portafolio](https://chiguin.com)**
 
 ---
 
@@ -237,14 +214,7 @@ Aplicación web para la creación, personalización y exportación de firmas de 
 
 **Tecnologías:** JavaScript • HTML5 • CSS3 • Cloudflare Pages • Cloudflare Workers • Cloudflare D1 • Web Crypto API
 
-<p>
-  <a href="https://firmastudio.chiguin.com">
-    <img src="https://img.shields.io/badge/Abrir%20aplicación-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir FirmaStudio" />
-  </a>
-  <a href="https://github.com/JstChiguin/FirmaStudio-publico">
-    <img src="https://img.shields.io/badge/Repositorio-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio público FirmaStudio" />
-  </a>
-</p>
+**[🌐 Abrir FirmaStudio](https://firmastudio.chiguin.com)** &nbsp;·&nbsp; **[💻 Repositorio público FirmaStudio](https://github.com/JstChiguin/FirmaStudio-publico)**
 
 ---
 
@@ -268,14 +238,7 @@ Una semana después de identificar el problema, entregué una primera versión f
 
 **Tecnologías:** HTML5 • CSS3 • JavaScript • Web Speech API • Docx.js
 
-<p>
-  <a href="https://parvulog.chiguin.com">
-    <img src="https://img.shields.io/badge/Abrir%20aplicación-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir ParvuLog" />
-  </a>
-  <a href="https://github.com/JstChiguin/ParvuLog">
-    <img src="https://img.shields.io/badge/Repositorio-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio ParvuLog" />
-  </a>
-</p>
+**[🌐 Abrir ParvuLog](https://parvulog.chiguin.com)** &nbsp;·&nbsp; **[💻 Repositorio ParvuLog](https://github.com/JstChiguin/ParvuLog)**
 
 ---
 
@@ -297,14 +260,7 @@ Aplicación web orientada a facilitar la redacción de documentos mediante recon
 
 **Tecnologías:** JavaScript • Whisper • ONNX • Web Speech API • Web Crypto API
 
-<p>
-  <a href="https://medivoz.chiguin.com/">
-    <img src="https://img.shields.io/badge/Abrir%20aplicación-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir MediVoz" />
-  </a>
-  <a href="https://github.com/JstChiguin/MediVoz">
-    <img src="https://img.shields.io/badge/Repositorio-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio MediVoz" />
-  </a>
-</p>
+**[🌐 Abrir MediVoz](https://medivoz.chiguin.com/)** &nbsp;·&nbsp; **[💻 Repositorio MediVoz](https://github.com/JstChiguin/MediVoz)**
 
 ---
 
@@ -326,14 +282,7 @@ Aplicación desarrollada a partir de una necesidad personal: facilitar el aprend
 
 **Tecnologías:** HTML5 • CSS3 • JavaScript • Web Speech API • Android
 
-<p>
-  <a href="https://irregularverbs.chiguin.com">
-    <img src="https://img.shields.io/badge/Abrir%20aplicación-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir IrregularVerbs" />
-  </a>
-  <a href="https://github.com/JstChiguin/IrregularVerbs">
-    <img src="https://img.shields.io/badge/Repositorio-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio IrregularVerbs" />
-  </a>
-</p>
+**[🌐 Abrir IrregularVerbs](https://irregularverbs.chiguin.com)** &nbsp;·&nbsp; **[💻 Repositorio IrregularVerbs](https://github.com/JstChiguin/IrregularVerbs)**
 
 ---
 
@@ -352,14 +301,7 @@ Aplicación web gratuita que automatiza el cálculo y control de horas extraordi
 - Generación de reportes PDF.
 - Notificaciones y almacenamiento local.
 
-<p>
-  <a href="https://hhee.chiguin.com">
-    <img src="https://img.shields.io/badge/Abrir%20aplicación-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir HHEE" />
-  </a>
-  <a href="https://github.com/JstChiguin/control-horas-extraordinarias">
-    <img src="https://img.shields.io/badge/Repositorio-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio HHEE" />
-  </a>
-</p>
+**[🌐 Abrir HHEE](https://hhee.chiguin.com)** &nbsp;·&nbsp; **[💻 Repositorio HHEE](https://github.com/JstChiguin/control-horas-extraordinarias)**
 
 ---
 
@@ -379,14 +321,7 @@ Aplicación web orientada a facilitar el estudio autónomo mediante herramientas
 - Importación y exportación de preguntas.
 - Almacenamiento local.
 
-<p>
-  <a href="https://practica.chiguin.com">
-    <img src="https://img.shields.io/badge/Abrir%20aplicación-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir Practica" />
-  </a>
-  <a href="https://github.com/JstChiguin/PractPruebOral">
-    <img src="https://img.shields.io/badge/Repositorio-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio Practica" />
-  </a>
-</p>
+**[🌐 Abrir Practica](https://practica.chiguin.com)** &nbsp;·&nbsp; **[💻 Repositorio Practica](https://github.com/JstChiguin/PractPruebOral)**
 
 ---
 
@@ -423,10 +358,7 @@ Nace a partir de necesidades identificadas durante mi experiencia en el área ad
 
 *Proyecto de autoría personal. No constituye un sistema institucional oficial ni implica adopción o aprobación por parte de una institución de salud.*
 
-<p>
-  <img src="https://img.shields.io/badge/Estado-En%20desarrollo-E5A50A?style=for-the-badge" alt="Proyecto en desarrollo" />
-  <img src="https://img.shields.io/badge/Repositorio-Privado-555555?style=for-the-badge&logo=github" alt="Repositorio privado" />
-</p>
+*🚧 Proyecto en desarrollo* &nbsp;·&nbsp; *🔒 Repositorio privado*
 
 ---
 
@@ -445,7 +377,7 @@ Plataforma orientada a la gestión de procesos de una clínica nutricional, inte
 Distingo dos desarrollos:
 
 - **Proyecto académico grupal:** realizado en equipo durante Desarrollo Full Stack II; conserva su repositorio público original.
-- **Continuación individual:** evolución independiente con repositorios separados de frontend y backend, actualmente privados. Incorpora mejoras de funcionalidades, arquitectura, seguridad y calidad del software. La demostración pública todavía no está disponible.
+- **Continuación individual:** evolución independiente con repositorios separados de frontend y backend, actualmente privados. Incorpora mejoras de funcionalidades, arquitectura, seguridad y calidad del software. La demostración pública está en preparación; su dirección ya está definida.
 
 ### ✨ Características
 
@@ -464,12 +396,9 @@ Distingo dos desarrollos:
 
 Java • Spring Boot • React • Vite • JavaScript • JWT • PostgreSQL • Oracle Database • MySQL • MongoDB • Docker • AWS • Swagger / OpenAPI
 
-<p>
-  <a href="https://github.com/JstChiguin/NutriVida">
-    <img src="https://img.shields.io/badge/Repositorio%20grupal-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio académico grupal NutriVida" />
-  </a>
-  <img src="https://img.shields.io/badge/Continuación%20individual-Repositorios%20privados-555555?style=for-the-badge" alt="Repositorios individuales privados" />
-</p>
+**[💻 Repositorio académico grupal NutriVida](https://github.com/JstChiguin/NutriVida)** &nbsp;·&nbsp; *🔒 Repositorios individuales privados*
+
+**[🌐 NutriVida — demostración en preparación](https://nutrivida.chiguin.com/)**
 
 ---
 
@@ -492,11 +421,7 @@ Plataforma académica ficticia desarrollada en pareja para gestionar diferentes 
 
 **Tecnologías:** Java • Spring Boot • Spring Cloud • MySQL • Flyway • Docker • Eureka Server • API Gateway • HATEOAS • Swagger / OpenAPI
 
-<p>
-  <a href="https://github.com/JstChiguin/Medilink">
-    <img src="https://img.shields.io/badge/Repositorio-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio MediLink" />
-  </a>
-</p>
+**[💻 Repositorio MediLink](https://github.com/JstChiguin/Medilink)**
 
 ---
 
@@ -518,11 +443,7 @@ Aplicación móvil desarrollada en equipo para registrar y consultar reportes op
 
 **Tecnologías:** Kotlin • Android Studio • Jetpack Compose • Room • SQLite • Gradle
 
-<p>
-  <a href="https://github.com/JstChiguin/Vitairos">
-    <img src="https://img.shields.io/badge/Repositorio-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio académico Vitairos" />
-  </a>
-</p>
+**[💻 Repositorio académico Vitairos](https://github.com/JstChiguin/Vitairos)**
 
 ---
 
@@ -683,11 +604,7 @@ Me interesa especialmente la ejecución local de modelos de inteligencia artific
 
 Las certificaciones profesionales fueron emitidas por CertiProf. Las credenciales respaldan conocimientos y formación; no representan por sí solas experiencia profesional previa en cada uno de los roles certificados. Los documentos, fechas de vigencia y enlaces de validación disponibles se encuentran en el portafolio.
 
-<p>
-  <a href="https://chiguin.com/#certificaciones">
-    <img src="https://img.shields.io/badge/Ver%20certificaciones-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Certificaciones y credenciales" />
-  </a>
-</p>
+**[📜 Certificaciones y credenciales](https://chiguin.com/#certificaciones)**
 
 ---
 
@@ -731,18 +648,7 @@ Mi objetivo es continuar desarrollando soluciones tecnológicas funcionales, seg
 # 📫 Contacto
 
 <p align="center">
-  <a href="https://chiguin.com">
-    <img src="https://img.shields.io/badge/Portafolio-chiguin.com-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/chiguin-chiang/">
-    <img src="https://img.shields.io/badge/LinkedIn-Chiguin%20Chiang-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:contacto@chiguin.com">
-    <img src="https://img.shields.io/badge/Email-Contacto-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo electrónico" />
-  </a>
-  <a href="https://github.com/JstChiguin">
-    <img src="https://img.shields.io/badge/GitHub-JstChiguin-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+  <a href="https://chiguin.com"><strong>🌐 Portafolio</strong></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/chiguin-chiang/"><strong>💼 LinkedIn</strong></a> &nbsp;·&nbsp; <a href="mailto:contacto@chiguin.com"><strong>✉️ Correo electrónico</strong></a> &nbsp;·&nbsp; <a href="https://github.com/JstChiguin"><strong>💻 GitHub</strong></a>
 </p>
 
 ---
