@@ -370,35 +370,71 @@ Proyectos desarrollados durante mi formación en Ingeniería Informática, aplic
 
 ## 🥗 NutriVida — Plataforma de gestión clínica nutricional
 
-**Proyecto académico · Desarrollo Full Stack**
+**Proyecto académico · Desarrollo Full Stack · Evolución individual**
 
-Plataforma orientada a la gestión de procesos de una clínica nutricional, integrando frontend, backend, arquitectura de microservicios y bases de datos.
+Plataforma orientada a la gestión integral de una clínica nutricional, integrando frontend, backend, arquitectura de microservicios, seguridad y bases de datos.
 
 Distingo dos desarrollos:
 
-- **Proyecto académico grupal:** realizado en equipo durante Desarrollo Full Stack II; conserva su repositorio público original.
-- **Continuación individual:** evolución independiente con repositorios separados de frontend y backend, actualmente privados. Incorpora mejoras de funcionalidades, arquitectura, seguridad y calidad del software. La demostración pública está en preparación; su dirección ya está definida.
+- **Proyecto académico grupal:** realizado en equipo durante Desarrollo Full Stack II en Duoc UC, utilizando MongoDB Atlas y AWS. Conserva su repositorio público original.
+- **Continuación individual:** evolución independiente con repositorios públicos separados de frontend y backend. Incorpora PostgreSQL, mejoras funcionales, seguridad, arquitectura, pruebas automatizadas, CI/CD y una demostración pública desplegada en Cloudflare Pages.
 
 ### ✨ Características
 
-- Frontend desarrollado con React.
-- Backend desarrollado con Spring Boot.
+- Frontend desarrollado con React y Vite.
+- Backend desarrollado con Java y Spring Boot.
 - Arquitectura de microservicios.
 - Desarrollo e integración de APIs REST.
-- Autenticación y autorización mediante JWT.
+- Autenticación JWT y autorización mediante Spring Security.
 - Control de acceso basado en roles.
-- Bases de datos relacionales y no relacionales.
+- Gestión de pacientes, nutricionistas y administradores.
+- Agendamiento, cancelación y reprogramación de citas.
+- Seguimiento nutricional, mediciones y planes alimenticios.
+- Pagos y comprobantes simulados.
 - Contenerización mediante Docker.
-- Documentación y pruebas de servicios.
-- Experiencia de despliegue en servicios Cloud.
+- Documentación técnica con Swagger / OpenAPI.
+- Pruebas unitarias, de integración y de navegador.
+- Automatización CI/CD mediante GitHub Actions.
+- Diseño responsive y accesibilidad.
+- Demostración pública con datos exclusivamente ficticios.
 
-**Tecnologías utilizadas en sus distintas implementaciones:**
+### 🛠️ Tecnologías
 
-Java • Spring Boot • React • Vite • JavaScript • JWT • PostgreSQL • Oracle Database • MySQL • MongoDB • Docker • AWS • Swagger / OpenAPI
+**Proyecto académico grupal:**
 
-**[💻 Repositorio académico grupal NutriVida](https://github.com/JstChiguin/NutriVida)** &nbsp;·&nbsp; *🔒 Repositorios individuales privados*
+Java • Spring Boot • React • Vite • JavaScript • JWT • MongoDB Atlas • Docker • AWS • Swagger / OpenAPI
 
-**[🌐 NutriVida — demostración en preparación](https://nutrivida.chiguin.com/)**
+**Desarrollo individual:**
+
+Java • Spring Boot • Spring Security • React • Vite • JavaScript • JWT • PostgreSQL • Docker • Swagger / OpenAPI • Vitest • JUnit • Playwright • GitHub Actions • Cloudflare Pages
+
+### 🧪 Calidad del software
+
+- Pruebas automatizadas de frontend y backend.
+- Pruebas de navegador en Chromium, Firefox y WebKit.
+- Integración continua mediante GitHub Actions.
+- Auditoría de dependencias y controles de seguridad.
+- Pruebas de regresión e integridad visual.
+
+### 💻 Repositorios públicos
+
+**Proyecto académico grupal**
+
+[💻 Repositorio académico grupal NutriVida](https://github.com/JstChiguin/NutriVida)
+
+**Desarrollo individual**
+
+[💻 Frontend](https://github.com/JstChiguin/nutrivida-individual-frontend) &nbsp;·&nbsp; [💻 Backend](https://github.com/JstChiguin/nutrivida-individual-backend)
+
+### 🌐 Demostración pública
+
+**[🚀 Explorar NutriVida DEMO](https://nutrivida.chiguin.com/)**
+
+Demostración interactiva disponible en Cloudflare Pages, con acceso a los perfiles de Administrador, Nutricionista y Paciente.
+
+La modalidad DEMO utiliza datos ficticios y un adaptador local que simula los contratos de la API REST, sin conexión a servidores ni bases de datos reales.
+
+La aplicación Full Stack completa conserva su arquitectura de microservicios con Java, Spring Boot y PostgreSQL, disponible para ejecución independiente.
 
 ---
 
