@@ -4,7 +4,7 @@
 
 > **«Identifico necesidades y las convierto en soluciones tecnológicas.»**
 
-Desarrollo aplicaciones web y móviles orientadas a resolver problemas reales, combinando desarrollo de software, automatización de procesos, arquitectura, seguridad y privacidad de la información.
+Desarrollo aplicaciones web, móviles y herramientas de automatización orientadas a resolver problemas reales. Combino mi experiencia administrativa y hospitalaria con el desarrollo de software, la seguridad, la privacidad y la inteligencia artificial aplicada.
 
 <p align="center">
   <a href="https://chiguin.com">
@@ -19,7 +19,7 @@ Desarrollo aplicaciones web y móviles orientadas a resolver problemas reales, c
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,java,spring,kotlin,git,github,docker,mysql,mongodb,linux,cloudflare&perline=7" alt="Tecnologías de desarrollo" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,java,spring,kotlin,nodejs,git,github,docker,postgres,mysql,mongodb,linux,cloudflare&perline=9" alt="Tecnologías de desarrollo" />
 </p>
 
 ---
@@ -32,7 +32,7 @@ Mi experiencia en el área administrativa y hospitalaria me ha permitido identif
 
 Me interesa participar en las diferentes etapas del ciclo de desarrollo de software, desde el análisis de requerimientos y diseño de la arquitectura hasta la implementación, las pruebas, el despliegue y el mantenimiento de aplicaciones.
 
-Actualmente desarrollo proyectos personales y académicos, integrando conocimientos de desarrollo Full Stack, aplicaciones móviles, bases de datos, servicios Cloud, inteligencia artificial y ciberseguridad.
+Actualmente desarrollo proyectos personales, académicos e independientes, integrando desarrollo Full Stack, aplicaciones móviles, bases de datos, servicios Cloud, inteligencia artificial y ciberseguridad. Complemento mi formación con 21 credenciales, entre ellas 17 certificaciones profesionales.
 
 ### 🎯 Áreas de interés
 
@@ -55,26 +55,26 @@ Actualmente desarrollo proyectos personales y académicos, integrando conocimien
 ## 💻 Lenguajes de programación y tecnologías web
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,java,kotlin" alt="Lenguajes y tecnologías web" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,java,kotlin" alt="Lenguajes y tecnologías web" />
 </p>
 
-HTML5 • CSS3 • JavaScript • Java • Kotlin • SQL • PL/SQL
+HTML5 • CSS3 • JavaScript • TypeScript • Java • Kotlin • SQL • PL/SQL
 
 ## 🎨 Frontend
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,vite,html,css,js" alt="Frontend" />
+  <img src="https://skillicons.dev/icons?i=react,vite,html,css,js,ts" alt="Frontend" />
 </p>
 
-React • Vite • Diseño Responsive • Componentes reutilizables • ExcelJS • Docx.js • Web Speech API
+React • Vite • TypeScript • JavaScript • esbuild • PWA • Diseño responsive • Componentes reutilizables • ExcelJS • Docx.js • Web Speech API
 
 ## ☕ Backend y microservicios
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,firebase,postman" alt="Backend" />
+  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,firebase,postman" alt="Backend" />
 </p>
 
-Java • Spring Boot • Spring Cloud • Spring Security • REST API • JWT • Eureka Server • API Gateway • HATEOAS • Swagger / OpenAPI • Firebase Authentication • Cloudflare Workers
+Java • Spring Boot • Spring Cloud • Spring Security • Node.js • TypeScript • REST API • JWT • Eureka Server • API Gateway • HATEOAS • Swagger / OpenAPI • Firebase Authentication • Cloudflare Workers
 
 ## 📱 Desarrollo móvil
 
@@ -87,10 +87,10 @@ Kotlin • Android Studio • Jetpack Compose • Kotlin Multiplatform • Compo
 ## 🗄️ Bases de datos
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,firebase" alt="Bases de datos" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,firebase" alt="Bases de datos" />
 </p>
 
-**Relacionales:** MySQL • Oracle Database • SQLite • Cloudflare D1
+**Relacionales:** PostgreSQL • MySQL • Oracle Database • SQLite • Cloudflare D1
 
 **No relacionales:** MongoDB • MongoDB Atlas • Cloud Firestore
 
@@ -118,7 +118,7 @@ Git • GitHub • GitHub Actions • Docker • Docker Compose • Cloudflare P
   <img src="https://skillicons.dev/icons?i=postman,githubactions,maven,gradle" alt="Pruebas de software" />
 </p>
 
-JUnit • Mockito • Postman • Swagger / OpenAPI • Pruebas unitarias • Pruebas de integración • Pruebas funcionales • Pruebas automatizadas • Pruebas de regresión
+JUnit • Mockito • Node.js Test Runner • Playwright • Postman • Swagger / OpenAPI • Pruebas unitarias • Pruebas de integración • Pruebas funcionales • Pruebas de extremo a extremo (E2E) • Pruebas de regresión • Auditorías de publicación
 
 ## 🛠️ Herramientas de desarrollo
 
@@ -130,13 +130,42 @@ Visual Studio Code • IntelliJ IDEA • Android Studio • Git • GitHub • P
 
 ---
 
-# 📂 Proyectos personales destacados
+# 📂 Proyectos personales y profesionales destacados
 
 Desarrollo soluciones tecnológicas a partir de necesidades reales, aplicando conocimientos de arquitectura, programación, experiencia de usuario, automatización y seguridad.
 
-Todos mis proyectos personales son de autoría propia.
+Mis proyectos personales son de autoría propia. Distingo los desarrollos independientes, los encargos profesionales y los trabajos académicos colaborativos. Los repositorios privados y las aplicaciones de acceso restringido no se enlazan públicamente.
 
-🌐 **[Conoce mi portafolio profesional](https://chiguin.com)**
+🌐 **[Conoce mis proyectos en el portafolio profesional](https://chiguin.com/#proyectos)**
+
+---
+
+## 🩺 DocenClin — Plataforma de evaluación y docencia clínica
+
+**Desarrollo independiente · Full Stack · En desarrollo · Repositorio privado · by Chiguin**
+
+Plataforma orientada a digitalizar la evaluación semanal y final de internos en entornos clínicos, facilitando la gestión de docentes, estudiantes, pautas y seguimiento del desempeño.
+
+### ✨ Características
+
+- Gestión de cuentas por invitación, roles, grupos de rotación y programación docente.
+- Pautas de evaluación configurables y seguimiento académico.
+- Cifrado de extremo a extremo y firma de contenido en el navegador.
+- Autenticación con contraseña, enlaces temporales o passkeys; segundo factor de autenticación.
+- Borradores cifrados, auditoría y respaldos protegidos.
+- Reportes PDF, XLSX y CSV.
+- Interfaz web instalable como PWA.
+
+**Tecnologías:** TypeScript • Node.js • esbuild • SQLite • Cloudflare Workers • Cloudflare D1 • Web Crypto API • WebAuthn
+
+**Estado:** Sistema en desarrollo, con acceso restringido. La demostración pública es una maqueta independiente con datos ficticios, sin acceso al sistema completo. El sistema no está aprobado para el uso de datos reales y no dispone de auditoría independiente.
+
+<p>
+  <a href="https://demo-docenclin.chiguin.com/">
+    <img src="https://img.shields.io/badge/Abrir%20demostraci%C3%B3n-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir demostración de DocenClin" />
+  </a>
+  <img src="https://img.shields.io/badge/Repositorio-Privado-555555?style=for-the-badge&logo=github" alt="Repositorio privado" />
+</p>
 
 ---
 
@@ -153,13 +182,68 @@ Aplicación web orientada a automatizar el procesamiento de informes relacionado
 - Generación de estadísticas y gráficos.
 - Visualización y organización de registros.
 - Procesamiento local de documentos.
-- Demostraciones mediante datos ficticios.
+- Demostración web mediante datos sintéticos.
+- Prototipo nativo para Windows en desarrollo, con Go y Gio.
 
 <p>
   <a href="https://yodo131.chiguin.com">
-    <img src="https://img.shields.io/badge/Abrir%20aplicación-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir Yodo-131" />
+    <img src="https://img.shields.io/badge/Abrir%20demostración-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir demostración de Yodo-131" />
   </a>
   <img src="https://img.shields.io/badge/Repositorio-Privado-555555?style=for-the-badge&logo=github" alt="Repositorio privado" />
+</p>
+
+---
+
+## 📂 Visor FC — Visor documental histórico
+
+**Primer proyecto comercial · Desarrollo independiente por encargo profesional · Acceso restringido · by Chiguin**
+
+Aplicación web orientada a facilitar la consulta de documentación histórica mediante una interfaz de solo lectura, considerando requerimientos específicos de confidencialidad, privacidad y control de acceso.
+
+### ✨ Características
+
+- Consulta y visualización organizada de documentos.
+- Búsqueda de registros.
+- Acceso en modalidad de solo lectura.
+- Autenticación mediante cuenta autorizada.
+- Integración con Google Drive.
+- Restricciones de acceso.
+
+<p>
+  <img src="https://img.shields.io/badge/Acceso-Restringido-555555?style=for-the-badge" alt="Acceso restringido" />
+  <a href="https://chiguin.com">
+    <img src="https://img.shields.io/badge/Ver%20portafolio-0891b2?style=for-the-badge" alt="Ver portafolio" />
+  </a>
+</p>
+
+---
+
+## ✒️ FirmaStudio — Editor de firmas de correo electrónico
+
+**Proyecto personal · Código público · by Chiguin**
+
+Aplicación web para la creación, personalización y exportación de firmas de correo electrónico estáticas y animadas.
+
+### ✨ Características
+
+- Edición y personalización visual.
+- Incorporación de imágenes y logotipos.
+- Elementos animados.
+- Exportación a PNG, GIF y HTML.
+- Importación y exportación de configuraciones.
+- Optimización de archivos animados para Outlook.
+- Acceso controlado a plantillas privadas.
+- Protección de configuraciones sensibles.
+
+**Tecnologías:** JavaScript • HTML5 • CSS3 • Cloudflare Pages • Cloudflare Workers • Cloudflare D1 • Web Crypto API
+
+<p>
+  <a href="https://firmastudio.chiguin.com">
+    <img src="https://img.shields.io/badge/Abrir%20aplicación-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir FirmaStudio" />
+  </a>
+  <a href="https://github.com/JstChiguin/FirmaStudio-publico">
+    <img src="https://img.shields.io/badge/Repositorio-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio público FirmaStudio" />
+  </a>
 </p>
 
 ---
@@ -195,57 +279,9 @@ Una semana después de identificar el problema, entregué una primera versión f
 
 ---
 
-## 📂 Visor FC — Visor documental histórico
-
-**Proyecto personal · Acceso restringido · by Chiguin**
-
-Aplicación web orientada a facilitar la consulta de documentación histórica mediante una interfaz de solo lectura, considerando requerimientos específicos de confidencialidad, privacidad y control de acceso.
-
-### ✨ Características
-
-- Consulta y visualización organizada de documentos.
-- Búsqueda de registros.
-- Acceso en modalidad de solo lectura.
-- Autenticación mediante cuenta autorizada.
-- Integración con Google Drive.
-- Restricciones de acceso.
-
-<p>
-  <img src="https://img.shields.io/badge/Acceso-Restringido-555555?style=for-the-badge" alt="Acceso restringido" />
-  <a href="https://chiguin.com">
-    <img src="https://img.shields.io/badge/Ver%20portafolio-0891b2?style=for-the-badge" alt="Ver portafolio" />
-  </a>
-</p>
-
----
-
-## ⏱️ HHEE — Control de Horas Extraordinarias
-
-**Proyecto personal · Repositorio privado · by Chiguin**
-
-Aplicación web que automatiza el registro, cálculo y control de horas extraordinarias, permitiendo aplicar reglas de cálculo y generar reportes de manera organizada.
-
-### ✨ Características
-
-- Registro y cálculo de horas extraordinarias.
-- Gestión de jornadas laborales.
-- Aplicación de reglas y límites de cálculo.
-- Resumen de horas.
-- Generación de reportes PDF.
-- Notificaciones y almacenamiento local.
-
-<p>
-  <a href="https://hhee.chiguin.com">
-    <img src="https://img.shields.io/badge/Abrir%20aplicación-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir HHEE" />
-  </a>
-  <img src="https://img.shields.io/badge/Repositorio-Privado-555555?style=for-the-badge&logo=github" alt="Repositorio privado" />
-</p>
-
----
-
 ## 🎙️ MediVoz — Dictado médico inteligente
 
-**Proyecto personal · Inteligencia artificial aplicada · by Chiguin**
+**Proyecto personal · Inteligencia artificial aplicada · Código público · by Chiguin**
 
 Aplicación web orientada a facilitar la redacción de documentos mediante reconocimiento de voz, incorporando inteligencia artificial local y herramientas de edición.
 
@@ -262,8 +298,11 @@ Aplicación web orientada a facilitar la redacción de documentos mediante recon
 **Tecnologías:** JavaScript • Whisper • ONNX • Web Speech API • Web Crypto API
 
 <p>
-  <a href="https://medivoz-chiguin.pages.dev">
+  <a href="https://medivoz.chiguin.com/">
     <img src="https://img.shields.io/badge/Abrir%20aplicación-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir MediVoz" />
+  </a>
+  <a href="https://github.com/JstChiguin/MediVoz">
+    <img src="https://img.shields.io/badge/Repositorio-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio MediVoz" />
   </a>
 </p>
 
@@ -283,7 +322,7 @@ Aplicación desarrollada a partir de una necesidad personal: facilitar el aprend
 - Exclusión individual de verbos.
 - Reproducción continua y bucles.
 - Diseño adaptable.
-- Versión para Android.
+- Versión para Android de uso personal, no distribuida.
 
 **Tecnologías:** HTML5 • CSS3 • JavaScript • Web Speech API • Android
 
@@ -293,6 +332,32 @@ Aplicación desarrollada a partir de una necesidad personal: facilitar el aprend
   </a>
   <a href="https://github.com/JstChiguin/IrregularVerbs">
     <img src="https://img.shields.io/badge/Repositorio-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio IrregularVerbs" />
+  </a>
+</p>
+
+---
+
+## ⏱️ HHEE — Control de Horas Extraordinarias
+
+**Proyecto personal · Código público · by Chiguin**
+
+Aplicación web gratuita que automatiza el cálculo y control de horas extraordinarias a partir de registros de marcaciones biométricas, mediante procesamiento local.
+
+### ✨ Características
+
+- Registro y cálculo de horas extraordinarias.
+- Gestión de jornadas laborales.
+- Aplicación de reglas y límites de cálculo.
+- Resumen de horas.
+- Generación de reportes PDF.
+- Notificaciones y almacenamiento local.
+
+<p>
+  <a href="https://hhee.chiguin.com">
+    <img src="https://img.shields.io/badge/Abrir%20aplicación-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir HHEE" />
+  </a>
+  <a href="https://github.com/JstChiguin/control-horas-extraordinarias">
+    <img src="https://img.shields.io/badge/Repositorio-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio HHEE" />
   </a>
 </p>
 
@@ -320,33 +385,6 @@ Aplicación web orientada a facilitar el estudio autónomo mediante herramientas
   </a>
   <a href="https://github.com/JstChiguin/PractPruebOral">
     <img src="https://img.shields.io/badge/Repositorio-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio Practica" />
-  </a>
-</p>
-
----
-
-## ✒️ FirmaStudio — Editor de firmas de correo electrónico
-
-**Proyecto personal · by Chiguin**
-
-Aplicación web para la creación, personalización y exportación de firmas de correo electrónico estáticas y animadas.
-
-### ✨ Características
-
-- Edición y personalización visual.
-- Incorporación de imágenes y logotipos.
-- Elementos animados.
-- Exportación a PNG, GIF y HTML.
-- Importación y exportación de configuraciones.
-- Optimización de archivos animados para Outlook.
-- Acceso controlado a plantillas privadas.
-- Protección de configuraciones sensibles.
-
-**Tecnologías:** JavaScript • HTML5 • CSS3 • Cloudflare Pages • Cloudflare Workers • Cloudflare D1 • Web Crypto API
-
-<p>
-  <a href="https://firmastudio.chiguin.com">
-    <img src="https://img.shields.io/badge/Abrir%20aplicación-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir FirmaStudio" />
   </a>
 </p>
 
@@ -404,7 +442,10 @@ Proyectos desarrollados durante mi formación en Ingeniería Informática, aplic
 
 Plataforma orientada a la gestión de procesos de una clínica nutricional, integrando frontend, backend, arquitectura de microservicios y bases de datos.
 
-He trabajado en el proyecto académico grupal y en una versión individual para profundizar en la implementación, seguridad, integración y persistencia de datos.
+Distingo dos desarrollos:
+
+- **Proyecto académico grupal:** realizado en equipo durante Desarrollo Full Stack II; conserva su repositorio público original.
+- **Continuación individual:** evolución independiente con repositorios separados de frontend y backend, actualmente privados. Incorpora mejoras de funcionalidades, arquitectura, seguridad y calidad del software. La demostración pública todavía no está disponible.
 
 ### ✨ Características
 
@@ -421,15 +462,22 @@ He trabajado en el proyecto académico grupal y en una versión individual para 
 
 **Tecnologías utilizadas en sus distintas implementaciones:**
 
-Java • Spring Boot • React • JavaScript • JWT • Oracle Database • MySQL • MongoDB • Docker • AWS • Swagger / OpenAPI
+Java • Spring Boot • React • Vite • JavaScript • JWT • PostgreSQL • Oracle Database • MySQL • MongoDB • Docker • AWS • Swagger / OpenAPI
+
+<p>
+  <a href="https://github.com/JstChiguin/NutriVida">
+    <img src="https://img.shields.io/badge/Repositorio%20grupal-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio académico grupal NutriVida" />
+  </a>
+  <img src="https://img.shields.io/badge/Continuación%20individual-Repositorios%20privados-555555?style=for-the-badge" alt="Repositorios individuales privados" />
+</p>
 
 ---
 
 ## ☕ MediLink — Plataforma de servicios médicos
 
-**Proyecto académico · Arquitectura de microservicios**
+**Proyecto académico colaborativo · Arquitectura de microservicios · En desarrollo · Código público**
 
-Plataforma desarrollada para gestionar diferentes procesos médicos mediante una arquitectura basada en microservicios.
+Plataforma académica ficticia desarrollada en pareja para gestionar diferentes procesos médicos mediante una arquitectura basada en microservicios. No está desplegada ni disponible como aplicación de producción.
 
 ### ✨ Características
 
@@ -454,9 +502,9 @@ Plataforma desarrollada para gestionar diferentes procesos médicos mediante una
 
 ## 📱 Vitairos — Aplicación móvil
 
-**Proyecto académico · Desarrollo Android**
+**Proyecto académico colaborativo · Desarrollo Android · Prototipo funcional · Código público**
 
-Aplicación móvil desarrollada mediante Kotlin y Jetpack Compose, aplicando conceptos de arquitectura, interfaces declarativas y persistencia local.
+Aplicación móvil desarrollada en equipo para registrar y consultar reportes operacionales en terreno, incluso sin conectividad, mediante Kotlin, Jetpack Compose y persistencia local. No cuenta con una aplicación publicada.
 
 ### ✨ Características
 
@@ -469,6 +517,12 @@ Aplicación móvil desarrollada mediante Kotlin y Jetpack Compose, aplicando con
 - Enfoque Offline-First.
 
 **Tecnologías:** Kotlin • Android Studio • Jetpack Compose • Room • SQLite • Gradle
+
+<p>
+  <a href="https://github.com/JstChiguin/Vitairos">
+    <img src="https://img.shields.io/badge/Repositorio-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio académico Vitairos" />
+  </a>
+</p>
 
 ---
 
@@ -505,6 +559,9 @@ Mi enfoque busca incorporar buenas prácticas desde las primeras etapas del desa
 - Control de acceso basado en roles (RBAC).
 - Gestión de sesiones y tokens JWT.
 - Cifrado de información mediante AES-GCM.
+- Cifrado de extremo a extremo y firma de contenido en el navegador, según el proyecto.
+- Autenticación multifactor, WebAuthn y passkeys.
+- Auditoría, trazabilidad y respaldo cifrado.
 - Web Crypto API.
 - Procesamiento local de información sensible.
 - Protección de credenciales y secretos.
@@ -565,9 +622,12 @@ Exploro la integración de inteligencia artificial en aplicaciones de software, 
 - 📄 Procesamiento y análisis de documentos.
 - ⚙️ Automatización inteligente de procesos.
 - 📚 Fundamentos de RAG (Retrieval-Augmented Generation).
+- 🤖 Gestión de agentes de inteligencia artificial.
+- ⚙️ Productividad y automatización asistida por IA.
+- 📋 Fundamentos de gestión de riesgos y uso responsable de IA.
 - 🔐 Inteligencia artificial orientada a la privacidad.
 
-Me interesa especialmente la ejecución local de modelos de inteligencia artificial como alternativa para reducir la exposición de información sensible a servicios externos.
+Me interesa especialmente la ejecución local de modelos de inteligencia artificial como alternativa para reducir la exposición de información sensible a servicios externos, junto con la gestión responsable de agentes y flujos de trabajo asistidos por IA. Distingo las competencias acreditadas de la experiencia demostrada en proyectos.
 
 ---
 
@@ -581,22 +641,51 @@ Me interesa especialmente la ejecución local de modelos de inteligencia artific
 
 - **Técnico en Administración.**
 
-## 📚 Formación complementaria
+## 📜 Certificaciones profesionales y formación complementaria
 
-He complementado mi formación mediante cursos, certificaciones y actividades relacionadas con:
+**21 credenciales documentadas: 17 certificaciones profesionales y 4 credenciales de formación complementaria.**
 
-- Inteligencia artificial.
-- Ciberseguridad.
-- Scrum y metodologías ágiles.
-- Desarrollo de software.
-- Herramientas de productividad.
-- Tecnologías emergentes.
+### 🔐 Ciberseguridad — 2
 
-Mis certificaciones y credenciales públicas están disponibles en mi portafolio profesional.
+- ISO/IEC 27001:2022 Foundation (I27001F).
+- ISO/IEC 27001:2022 Internal Auditor (I27001IA).
+
+### 🤖 Inteligencia artificial — 7
+
+- AI Agent Manager Professional Certification (AIAM).
+- AI Productivity Professional Certification (AIPPC).
+- AI Risk Manager Professional Certification (AIRMPC).
+- Prompt Engineering Foundation Professional Certification (CPEFPC).
+- Artificial Intelligence Expert Certificate (CAIEC).
+- Artificial Intelligence Professional Certification (CAIPC).
+- Generative AI Professional Certification (GAIPC).
+
+### ☁️ DevOps y gestión de servicios — 2
+
+- ISO/IEC 20000:2018 Foundation (I20000F).
+- Software Project Leader Professional Certification (SPLPC).
+
+### 📋 Scrum y metodologías ágiles — 6
+
+- Scaled Scrum Professional Certification (SSPC).
+- Scrum Advanced Professional Certification (SAPC).
+- Scrum Master Professional Certification (SMPC).
+- Scrum Product Owner Professional Certification (SPOPC).
+- Scrum Developer Professional Certification (SDPC).
+- Scrum Foundation Professional Certification (SFPC).
+
+### 📚 Formación complementaria — 4
+
+- Masterclass NVIDIA: Innovando hacia el futuro — Duoc UC.
+- Track Ciberseguridad — Duoc UC.
+- Diseña con IA en Canva — Duoc UC.
+- Microsoft Excel 2016 Básico — Centro de Estudios de la Administración del Estado (CEA).
+
+Las certificaciones profesionales fueron emitidas por CertiProf. Las credenciales respaldan conocimientos y formación; no representan por sí solas experiencia profesional previa en cada uno de los roles certificados. Los documentos, fechas de vigencia y enlaces de validación disponibles se encuentran en el portafolio.
 
 <p>
-  <a href="https://chiguin.com">
-    <img src="https://img.shields.io/badge/Ver%20formación%20y%20certificaciones-0891b2?style=for-the-badge" alt="Formación y certificaciones" />
+  <a href="https://chiguin.com/#certificaciones">
+    <img src="https://img.shields.io/badge/Ver%20certificaciones-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Certificaciones y credenciales" />
   </a>
 </p>
 
